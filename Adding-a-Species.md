@@ -6,7 +6,7 @@ The idea is that you should be able to import any type of character into the sys
 
 ## Character Requirements
 TODO check thoroughly
-- Must be Humanoid
+- Must be Humanoid (resolving this is in progress)
 - Must NOT have an `<ai />` element defined
 - Must have `<Vars />` defined
 - Must have `<MenuCategory />` and `<Pronouns />` defined
