@@ -8,8 +8,8 @@ The idea is that you should be able to import any type of character into the sys
 TODO check thoroughly
 - Must have these character attributes:
   - `UsesHumanAI="True"` (solution is in progress)
-  - `SpecifierTags="True"`
-  - `HasInfo="True"`
+  - `HasInfo="True"` (Characters won't have CharacterInfo without this)
+  - `SpecifierTags="True"` (Required for characters to have jobs)
 
 - Must have these elements defined:
   - `<Vars />`, containing atleast one `<Var />` with atleast 1 tag
