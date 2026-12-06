@@ -24,7 +24,7 @@ Then, you include a path to an xml file that will actually define the species, l
 An example of a completed `filelist.xml` would look something like this:
 ```xml
 <contentpackage name="My lizard mod" corepackage="false">
-  <Dependency identifier="nonhumanraces" names="Non-Human Races Base" ids="3232154341" order="Above" isoptional="false"/>
+  <Dependency identifier="nonhumanraces" names="Non-Human Races Base" steamappids="3232154341" order="Above" isoptional="false"/>
   <Character file="%ModDir%/Content/Characters/Lizardman/Lizardman.xml" />
   <Character file="%ModDir%/Content/Characters/Lizardmanhusk/Lizardmanhusk.xml" />
   <Species file="%ModDir%/Content/species.xml" />
