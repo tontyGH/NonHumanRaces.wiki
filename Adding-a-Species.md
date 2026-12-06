@@ -9,7 +9,7 @@ TODO check thoroughly
 - Must be Humanoid
 - Must NOT have an `<ai />` element defined
 - Must have `<Vars />` defined
-- Must have `<MenuCategory />` and <Pronouns /> defined
+- Must have `<MenuCategory />` and `<Pronouns />` defined
 - Must have a `<HeadAttachents />` element defined (does not need any wearables?)
 
 # Defining the species
