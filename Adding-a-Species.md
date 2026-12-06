@@ -6,11 +6,21 @@ The idea is that you should be able to import any type of character into the sys
 
 ## Character Requirements
 TODO check thoroughly
-- Must be Humanoid (resolving this is in progress)
+- Must have these character attributes:
+  - `UsesHumanAI="True"` (solution is in progress)
+  - `SpecifierTags="True"`
+  - `HasInfo="True"`
+
+- Must have these elements defined:
+  - `<Vars />`, containing atleast one `<Var />` with atleast 1 tag
+  - `<MenuCategory />`, set to that var
+  - `<Heads />`, with atleast one `<Head />` element with a valid tag
+  - `<HeadAttachments />`, which can be empty.
+
 - Must NOT have an `<ai />` element defined
-- Must have `<Vars />` defined
-- Must have `<MenuCategory />` and `<Pronouns />` defined
-- Must have a `<HeadAttachents />` element defined (does not need any wearables?)
+
+## Character Customization
+NHR mimics the customization features that Barotrauma has by default. While it has some flexion, the system can be rigid if you want to create very in-depth customization. NHR is unlikely to support more than what Barotrauma offers due to compatibility concerns.
 
 # Defining the species
 
