@@ -1,3 +1,5 @@
+# NOTE: NHR IS CURRENTLY ON A LEGACY PATCH WHICH DOES NOT APPLY THIS SYSTEM, INSPECT THE LUA EXTENSION INSTEAD
+
 This is a simple guide on how to add a Species into NHR.  
 The guide assumes you know how to create [a simple mod](https://regalis11.github.io/BaroModDoc/Intro/ContentPackages.html) and [a character](https://regalis11.github.io/BaroModDoc/Editors/CharacterEditor.html), if not then see the linked guides.
 
